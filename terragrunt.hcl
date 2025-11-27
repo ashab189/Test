@@ -9,10 +9,11 @@ locals {
       "type" : "fixed",
       "value" : "application:databricks"
     },
-    "custom_tags.Owner" : {
+    "custom_tags.Owner" :
+{
       "type" : "fixed",
       "value" : "EPRID:0000+Name:team-aa+Contact:abcd@external.groups.com"
     }
 }
-    EOF
+         EOF
   }
